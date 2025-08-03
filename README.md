@@ -2,8 +2,8 @@
 
 A lightweight TypeScript library for generating random Unicode emojis. Features embedded Unicode data for instant offline usage with 3,781+ emojis across 100 categories.
 
-[![NPM Version](https://img.shields.io/npm/v/unicode-gen.svg)](https://www.npmjs.com/package/unicode-gen)
-[![NPM Downloads](https://img.shields.io/npm/dm/unicode-gen.svg)](https://www.npmjs.com/package/unicode-gen)
+[![NPM Version](https://img.shields.io/npm/v/@neabyte/unicode-gen.svg)](https://www.npmjs.com/package/@neabyte/unicode-gen)
+[![NPM Downloads](https://img.shields.io/npm/dm/@neabyte/unicode-gen.svg)](https://www.npmjs.com/package/@neabyte/unicode-gen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8.3-blue.svg)](https://www.typescriptlang.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18.0.0-green.svg)](https://nodejs.org/)
@@ -24,21 +24,21 @@ A lightweight TypeScript library for generating random Unicode emojis. Features 
 ### Node.js
 
 ```bash
-npm install unicode-gen
+npm install @neabyte/unicode-gen
 ```
 
 ### Browser
 
 ```html
 <!-- Via CDN -->
-<script src="https://unpkg.com/unicode-gen@latest/dist/unicode-gen.min.js"></script>
+<script src="https://unpkg.com/@neabyte/unicode-gen@latest/dist/unicode-gen.min.js"></script>
 
 <!-- Or download and include locally -->
 <script src="path/to/unicode-gen.min.js"></script>
 
 <!-- ES Modules -->
 <script type="module">
-  import generator from 'https://unpkg.com/unicode-gen@latest/dist/unicode-gen.esm.js'
+  import generator from 'https://unpkg.com/@neabyte/unicode-gen@latest/dist/unicode-gen.esm.js'
 </script>
 ```
 
@@ -47,7 +47,7 @@ npm install unicode-gen
 ### Node.js
 
 ```javascript
-import generator from 'unicode-gen'
+import generator from '@neabyte/unicode-gen'
 
 // Get random emoji
 generator.random() // '😀'
@@ -66,7 +66,7 @@ generator.random() // '😀'
 ### Basic Examples
 
 ```javascript
-import generator from 'unicode-gen'
+import generator from '@neabyte/unicode-gen'
 
 // Get random emoji (default)
 generator.random() // '😀'
@@ -121,7 +121,7 @@ Returns all emojis in the specified category.
 
 ```javascript
 // Create your own instance
-import { UnicodeGenerator } from 'unicode-gen'
+import { UnicodeGenerator } from '@neabyte/unicode-gen'
 
 const generator = new UnicodeGenerator()
 await generator.loadData()

@@ -141,7 +141,7 @@ Generate random Unicode emojis with flexible options.
 ### Basic Usage
 
 \`\`\`javascript
-import { UnicodeGenerator } from 'unicode-gen'
+import { UnicodeGenerator } from '@neabyte/unicode-gen'
 
 const generator = new UnicodeGenerator()
 await generator.loadData()
