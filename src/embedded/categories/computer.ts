@@ -16,7 +16,7 @@ export const computer: EmojiData[] = [
   { code: '1F4BE', emoji: '💾' },
   { code: '1F4BF', emoji: '💿' },
   { code: '1F4C0', emoji: '📀' },
-  { code: '1F9EE', emoji: '🧮' }
+  { code: '1F9EE', emoji: '🧮' },
 ]
 
 export default computer

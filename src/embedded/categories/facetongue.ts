@@ -8,7 +8,7 @@ export const facetongue: EmojiData[] = [
   { code: '1F61C', emoji: '😜' },
   { code: '1F92A', emoji: '🤪' },
   { code: '1F61D', emoji: '😝' },
-  { code: '1F911', emoji: '🤑' }
+  { code: '1F911', emoji: '🤑' },
 ]
 
 export default facetongue

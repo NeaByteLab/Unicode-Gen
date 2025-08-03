@@ -494,7 +494,7 @@ export const personrole: EmojiData[] = [
   { code: '1F9D1 1F3FC 200D 1F37C', emoji: '🧑🏼‍🍼' },
   { code: '1F9D1 1F3FD 200D 1F37C', emoji: '🧑🏽‍🍼' },
   { code: '1F9D1 1F3FE 200D 1F37C', emoji: '🧑🏾‍🍼' },
-  { code: '1F9D1 1F3FF 200D 1F37C', emoji: '🧑🏿‍🍼' }
+  { code: '1F9D1 1F3FF 200D 1F37C', emoji: '🧑🏿‍🍼' },
 ]
 
 export default personrole

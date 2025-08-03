@@ -19,7 +19,7 @@ export const plantother: EmojiData[] = [
   { code: '1FAB9', emoji: '🪹' },
   { code: '1FABA', emoji: '🪺' },
   { code: '1F344', emoji: '🍄' },
-  { code: '1FABE', emoji: '🪾' }
+  { code: '1FABE', emoji: '🪾' },
 ]
 
 export default plantother

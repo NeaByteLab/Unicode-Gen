@@ -33,7 +33,7 @@ export const time: EmojiData[] = [
   { code: '1F559', emoji: '🕙' },
   { code: '1F565', emoji: '🕥' },
   { code: '1F55A', emoji: '🕚' },
-  { code: '1F566', emoji: '🕦' }
+  { code: '1F566', emoji: '🕦' },
 ]
 
 export default time

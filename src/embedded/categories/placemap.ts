@@ -9,7 +9,7 @@ export const placemap: EmojiData[] = [
   { code: '1F310', emoji: '🌐' },
   { code: '1F5FA FE0F', emoji: '🗺️' },
   { code: '1F5FE', emoji: '🗾' },
-  { code: '1F9ED', emoji: '🧭' }
+  { code: '1F9ED', emoji: '🧭' },
 ]
 
 export default placemap

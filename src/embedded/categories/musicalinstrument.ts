@@ -14,7 +14,7 @@ export const musicalinstrument: EmojiData[] = [
   { code: '1FA98', emoji: '🪘' },
   { code: '1FA87', emoji: '🪇' },
   { code: '1FA88', emoji: '🪈' },
-  { code: '1FA89', emoji: '🪉' }
+  { code: '1FA89', emoji: '🪉' },
 ]
 
 export default musicalinstrument

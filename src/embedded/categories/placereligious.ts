@@ -8,7 +8,7 @@ export const placereligious: EmojiData[] = [
   { code: '1F6D5', emoji: '🛕' },
   { code: '1F54D', emoji: '🕍' },
   { code: '26E9 FE0F', emoji: '⛩️' },
-  { code: '1F54B', emoji: '🕋' }
+  { code: '1F54B', emoji: '🕋' },
 ]
 
 export default placereligious

@@ -11,7 +11,7 @@ export const placegeographic: EmojiData[] = [
   { code: '1F3D6 FE0F', emoji: '🏖️' },
   { code: '1F3DC FE0F', emoji: '🏜️' },
   { code: '1F3DD FE0F', emoji: '🏝️' },
-  { code: '1F3DE FE0F', emoji: '🏞️' }
+  { code: '1F3DE FE0F', emoji: '🏞️' },
 ]
 
 export default placegeographic

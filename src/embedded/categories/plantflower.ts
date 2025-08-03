@@ -14,7 +14,7 @@ export const plantflower: EmojiData[] = [
   { code: '1F33B', emoji: '🌻' },
   { code: '1F33C', emoji: '🌼' },
   { code: '1F337', emoji: '🌷' },
-  { code: '1FABB', emoji: '🪻' }
+  { code: '1FABB', emoji: '🪻' },
 ]
 
 export default plantflower

@@ -18,7 +18,7 @@ export const lightvideo: EmojiData[] = [
   { code: '1F4A1', emoji: '💡' },
   { code: '1F526', emoji: '🔦' },
   { code: '1F3EE', emoji: '🏮' },
-  { code: '1FA94', emoji: '🪔' }
+  { code: '1FA94', emoji: '🪔' },
 ]
 
 export default lightvideo

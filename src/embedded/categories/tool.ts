@@ -29,7 +29,7 @@ export const tool: EmojiData[] = [
   { code: '1F9F0', emoji: '🧰' },
   { code: '1F9F2', emoji: '🧲' },
   { code: '1FA9C', emoji: '🪜' },
-  { code: '1FA8F', emoji: '🪏' }
+  { code: '1FA8F', emoji: '🪏' },
 ]
 
 export default tool

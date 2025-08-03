@@ -16,7 +16,7 @@ export const emotion: EmojiData[] = [
   { code: '1F5E8 FE0F', emoji: '🗨️' },
   { code: '1F5EF FE0F', emoji: '🗯️' },
   { code: '1F4AD', emoji: '💭' },
-  { code: '1F4A4', emoji: '💤' }
+  { code: '1F4A4', emoji: '💤' },
 ]
 
 export default emotion

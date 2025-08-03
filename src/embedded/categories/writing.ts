@@ -9,7 +9,7 @@ export const writing: EmojiData[] = [
   { code: '1F58A FE0F', emoji: '🖊️' },
   { code: '1F58C FE0F', emoji: '🖌️' },
   { code: '1F58D FE0F', emoji: '🖍️' },
-  { code: '1F4DD', emoji: '📝' }
+  { code: '1F4DD', emoji: '📝' },
 ]
 
 export default writing

@@ -26,7 +26,7 @@ export const game: EmojiData[] = [
   { code: '265F FE0F', emoji: '♟️' },
   { code: '1F0CF', emoji: '🃏' },
   { code: '1F004', emoji: '🀄' },
-  { code: '1F3B4', emoji: '🎴' }
+  { code: '1F3B4', emoji: '🎴' },
 ]
 
 export default game

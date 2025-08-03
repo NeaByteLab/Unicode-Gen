@@ -14,7 +14,7 @@ export const faceunwell: EmojiData[] = [
   { code: '1F974', emoji: '🥴' },
   { code: '1F635', emoji: '😵' },
   { code: '1F635 200D 1F4AB', emoji: '😵‍💫' },
-  { code: '1F92F', emoji: '🤯' }
+  { code: '1F92F', emoji: '🤯' },
 ]
 
 export default faceunwell

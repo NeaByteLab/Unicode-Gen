@@ -15,7 +15,7 @@ export const transportsign: EmojiData[] = [
   { code: '1F6C2', emoji: '🛂' },
   { code: '1F6C3', emoji: '🛃' },
   { code: '1F6C4', emoji: '🛄' },
-  { code: '1F6C5', emoji: '🛅' }
+  { code: '1F6C5', emoji: '🛅' },
 ]
 
 export default transportsign

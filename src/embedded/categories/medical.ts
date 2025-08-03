@@ -9,7 +9,7 @@ export const medical: EmojiData[] = [
   { code: '1FA79', emoji: '🩹' },
   { code: '1FA7C', emoji: '🩼' },
   { code: '1FA7A', emoji: '🩺' },
-  { code: '1FA7B', emoji: '🩻' }
+  { code: '1FA7B', emoji: '🩻' },
 ]
 
 export default medical

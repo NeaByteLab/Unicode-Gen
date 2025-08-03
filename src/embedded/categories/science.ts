@@ -9,7 +9,7 @@ export const science: EmojiData[] = [
   { code: '1F9EC', emoji: '🧬' },
   { code: '1F52C', emoji: '🔬' },
   { code: '1F52D', emoji: '🔭' },
-  { code: '1F4E1', emoji: '📡' }
+  { code: '1F4E1', emoji: '📡' },
 ]
 
 export default science

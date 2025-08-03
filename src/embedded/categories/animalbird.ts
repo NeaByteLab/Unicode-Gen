@@ -24,7 +24,7 @@ export const animalbird: EmojiData[] = [
   { code: '1FABD', emoji: '🪽' },
   { code: '1F426 200D 2B1B', emoji: '🐦‍⬛' },
   { code: '1FABF', emoji: '🪿' },
-  { code: '1F426 200D 1F525', emoji: '🐦‍🔥' }
+  { code: '1F426 200D 1F525', emoji: '🐦‍🔥' },
 ]
 
 export default animalbird

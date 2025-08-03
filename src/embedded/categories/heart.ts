@@ -27,7 +27,7 @@ export const heart: EmojiData[] = [
   { code: '1F90E', emoji: '🤎' },
   { code: '1F5A4', emoji: '🖤' },
   { code: '1FA76', emoji: '🩶' },
-  { code: '1F90D', emoji: '🤍' }
+  { code: '1F90D', emoji: '🤍' },
 ]
 
 export default heart

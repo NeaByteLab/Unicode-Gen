@@ -18,7 +18,7 @@ export const faceneutralskeptical: EmojiData[] = [
   { code: '1F925', emoji: '🤥' },
   { code: '1FAE8', emoji: '🫨' },
   { code: '1F642 200D 2194 FE0F', emoji: '🙂‍↔️' },
-  { code: '1F642 200D 2195 FE0F', emoji: '🙂‍↕️' }
+  { code: '1F642 200D 2195 FE0F', emoji: '🙂‍↕️' },
 ]
 
 export default faceneutralskeptical

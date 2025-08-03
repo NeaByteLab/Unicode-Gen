@@ -10,7 +10,7 @@ export const animalreptile: EmojiData[] = [
   { code: '1F432', emoji: '🐲' },
   { code: '1F409', emoji: '🐉' },
   { code: '1F995', emoji: '🦕' },
-  { code: '1F996', emoji: '🦖' }
+  { code: '1F996', emoji: '🦖' },
 ]
 
 export default animalreptile

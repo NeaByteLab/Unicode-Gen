@@ -23,7 +23,7 @@ export const event: EmojiData[] = [
   { code: '1F381', emoji: '🎁' },
   { code: '1F397 FE0F', emoji: '🎗️' },
   { code: '1F39F FE0F', emoji: '🎟️' },
-  { code: '1F3AB', emoji: '🎫' }
+  { code: '1F3AB', emoji: '🎫' },
 ]
 
 export default event

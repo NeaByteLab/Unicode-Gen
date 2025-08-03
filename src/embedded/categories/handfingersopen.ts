@@ -68,7 +68,7 @@ export const handfingersopen: EmojiData[] = [
   { code: '1FAF8 1F3FC', emoji: '🫸🏼' },
   { code: '1FAF8 1F3FD', emoji: '🫸🏽' },
   { code: '1FAF8 1F3FE', emoji: '🫸🏾' },
-  { code: '1FAF8 1F3FF', emoji: '🫸🏿' }
+  { code: '1FAF8 1F3FF', emoji: '🫸🏿' },
 ]
 
 export default handfingersopen

@@ -1,5 +1,5 @@
 {
-  "name": "unicode-gen",
+  "name": "@neabyte/unicode-gen",
   "version": "1.0.1",
   "description": "A lightweight TypeScript library for generating random Unicode emojis with embedded data for instant offline usage",
   "main": "dist/index.js",

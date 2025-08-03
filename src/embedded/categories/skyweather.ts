@@ -49,7 +49,7 @@ export const skyweather: EmojiData[] = [
   { code: '2604 FE0F', emoji: '☄️' },
   { code: '1F525', emoji: '🔥' },
   { code: '1F4A7', emoji: '💧' },
-  { code: '1F30A', emoji: '🌊' }
+  { code: '1F30A', emoji: '🌊' },
 ]
 
 export default skyweather

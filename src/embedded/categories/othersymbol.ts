@@ -24,7 +24,7 @@ export const othersymbol: EmojiData[] = [
   { code: '00A9 FE0F', emoji: '©️' },
   { code: '00AE FE0F', emoji: '®️' },
   { code: '2122 FE0F', emoji: '™️' },
-  { code: '1FADF', emoji: '🫟' }
+  { code: '1FADF', emoji: '🫟' },
 ]
 
 export default othersymbol

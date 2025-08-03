@@ -28,7 +28,7 @@ export const faceconcerned: EmojiData[] = [
   { code: '1F613', emoji: '😓' },
   { code: '1F629', emoji: '😩' },
   { code: '1F62B', emoji: '😫' },
-  { code: '1F971', emoji: '🥱' }
+  { code: '1F971', emoji: '🥱' },
 ]
 
 export default faceconcerned

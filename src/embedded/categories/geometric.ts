@@ -36,7 +36,7 @@ export const geometric: EmojiData[] = [
   { code: '1F4A0', emoji: '💠' },
   { code: '1F518', emoji: '🔘' },
   { code: '1F533', emoji: '🔳' },
-  { code: '1F532', emoji: '🔲' }
+  { code: '1F532', emoji: '🔲' },
 ]
 
 export default geometric

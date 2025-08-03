@@ -10,7 +10,7 @@ export const facecostume: EmojiData[] = [
   { code: '1F47B', emoji: '👻' },
   { code: '1F47D', emoji: '👽' },
   { code: '1F47E', emoji: '👾' },
-  { code: '1F916', emoji: '🤖' }
+  { code: '1F916', emoji: '🤖' },
 ]
 
 export default facecostume

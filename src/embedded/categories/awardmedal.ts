@@ -8,7 +8,7 @@ export const awardmedal: EmojiData[] = [
   { code: '1F3C5', emoji: '🏅' },
   { code: '1F947', emoji: '🥇' },
   { code: '1F948', emoji: '🥈' },
-  { code: '1F949', emoji: '🥉' }
+  { code: '1F949', emoji: '🥉' },
 ]
 
 export default awardmedal

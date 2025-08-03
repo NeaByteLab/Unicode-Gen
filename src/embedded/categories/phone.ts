@@ -8,7 +8,7 @@ export const phone: EmojiData[] = [
   { code: '260E FE0F', emoji: '☎️' },
   { code: '1F4DE', emoji: '📞' },
   { code: '1F4DF', emoji: '📟' },
-  { code: '1F4E0', emoji: '📠' }
+  { code: '1F4E0', emoji: '📠' },
 ]
 
 export default phone

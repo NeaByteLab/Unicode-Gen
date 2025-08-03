@@ -15,7 +15,7 @@ export const religion: EmojiData[] = [
   { code: '262E FE0F', emoji: '☮️' },
   { code: '1F54E', emoji: '🕎' },
   { code: '1F52F', emoji: '🔯' },
-  { code: '1FAAF', emoji: '🪯' }
+  { code: '1FAAF', emoji: '🪯' },
 ]
 
 export default religion

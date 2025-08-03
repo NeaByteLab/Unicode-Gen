@@ -50,7 +50,7 @@ export const bodyparts: EmojiData[] = [
   { code: '1F441 FE0F', emoji: '👁️' },
   { code: '1F445', emoji: '👅' },
   { code: '1F444', emoji: '👄' },
-  { code: '1FAE6', emoji: '🫦' }
+  { code: '1FAE6', emoji: '🫦' },
 ]
 
 export default bodyparts

@@ -329,7 +329,7 @@ export const personactivity: EmojiData[] = [
   { code: '1F9D7 1F3FC 200D 2640 FE0F', emoji: '🧗🏼‍♀️' },
   { code: '1F9D7 1F3FD 200D 2640 FE0F', emoji: '🧗🏽‍♀️' },
   { code: '1F9D7 1F3FE 200D 2640 FE0F', emoji: '🧗🏾‍♀️' },
-  { code: '1F9D7 1F3FF 200D 2640 FE0F', emoji: '🧗🏿‍♀️' }
+  { code: '1F9D7 1F3FF 200D 2640 FE0F', emoji: '🧗🏿‍♀️' },
 ]
 
 export default personactivity

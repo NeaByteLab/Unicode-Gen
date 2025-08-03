@@ -9,7 +9,7 @@ export const dishware: EmojiData[] = [
   { code: '1F944', emoji: '🥄' },
   { code: '1F52A', emoji: '🔪' },
   { code: '1FAD9', emoji: '🫙' },
-  { code: '1F3FA', emoji: '🏺' }
+  { code: '1F3FA', emoji: '🏺' },
 ]
 
 export default dishware

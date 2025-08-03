@@ -261,7 +261,7 @@ export const countryflag: EmojiData[] = [
   { code: '1F1FE 1F1F9', emoji: '🇾🇹' },
   { code: '1F1FF 1F1E6', emoji: '🇿🇦' },
   { code: '1F1FF 1F1F2', emoji: '🇿🇲' },
-  { code: '1F1FF 1F1FC', emoji: '🇿🇼' }
+  { code: '1F1FF 1F1FC', emoji: '🇿🇼' },
 ]
 
 export default countryflag

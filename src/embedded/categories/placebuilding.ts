@@ -29,7 +29,7 @@ export const placebuilding: EmojiData[] = [
   { code: '1F3F0', emoji: '🏰' },
   { code: '1F492', emoji: '💒' },
   { code: '1F5FC', emoji: '🗼' },
-  { code: '1F5FD', emoji: '🗽' }
+  { code: '1F5FD', emoji: '🗽' },
 ]
 
 export default placebuilding

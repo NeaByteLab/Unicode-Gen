@@ -52,7 +52,7 @@ export const transportground: EmojiData[] = [
   { code: '1F6A5', emoji: '🚥' },
   { code: '1F6A6', emoji: '🚦' },
   { code: '1F6D1', emoji: '🛑' },
-  { code: '1F6A7', emoji: '🚧' }
+  { code: '1F6A7', emoji: '🚧' },
 ]
 
 export default transportground

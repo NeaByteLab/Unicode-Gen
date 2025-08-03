@@ -11,7 +11,7 @@ export const catface: EmojiData[] = [
   { code: '1F63D', emoji: '😽' },
   { code: '1F640', emoji: '🙀' },
   { code: '1F63F', emoji: '😿' },
-  { code: '1F63E', emoji: '😾' }
+  { code: '1F63E', emoji: '😾' },
 ]
 
 export default catface

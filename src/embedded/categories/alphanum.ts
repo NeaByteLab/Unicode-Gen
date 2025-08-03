@@ -41,7 +41,7 @@ export const alphanum: EmojiData[] = [
   { code: '3297 FE0F', emoji: '㊗️' },
   { code: '3299 FE0F', emoji: '㊙️' },
   { code: '1F23A', emoji: '🈺' },
-  { code: '1F235', emoji: '🈵' }
+  { code: '1F235', emoji: '🈵' },
 ]
 
 export default alphanum

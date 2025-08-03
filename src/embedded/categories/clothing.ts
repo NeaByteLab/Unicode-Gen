@@ -49,7 +49,7 @@ export const clothing: EmojiData[] = [
   { code: '1F4FF', emoji: '📿' },
   { code: '1F484', emoji: '💄' },
   { code: '1F48D', emoji: '💍' },
-  { code: '1F48E', emoji: '💎' }
+  { code: '1F48E', emoji: '💎' },
 ]
 
 export default clothing

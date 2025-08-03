@@ -15,7 +15,7 @@ export const transportair: EmojiData[] = [
   { code: '1F6A1', emoji: '🚡' },
   { code: '1F6F0 FE0F', emoji: '🛰️' },
   { code: '1F680', emoji: '🚀' },
-  { code: '1F6F8', emoji: '🛸' }
+  { code: '1F6F8', emoji: '🛸' },
 ]
 
 export default transportair

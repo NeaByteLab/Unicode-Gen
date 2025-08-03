@@ -23,7 +23,7 @@ export const arrow: EmojiData[] = [
   { code: '1F51A', emoji: '🔚' },
   { code: '1F51B', emoji: '🔛' },
   { code: '1F51C', emoji: '🔜' },
-  { code: '1F51D', emoji: '🔝' }
+  { code: '1F51D', emoji: '🔝' },
 ]
 
 export default arrow

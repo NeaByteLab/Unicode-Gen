@@ -159,7 +159,7 @@ export const personfantasy: EmojiData[] = [
   { code: '1F9DF', emoji: '🧟' },
   { code: '1F9DF 200D 2642 FE0F', emoji: '🧟‍♂️' },
   { code: '1F9DF 200D 2640 FE0F', emoji: '🧟‍♀️' },
-  { code: '1F9CC', emoji: '🧌' }
+  { code: '1F9CC', emoji: '🧌' },
 ]
 
 export default personfantasy

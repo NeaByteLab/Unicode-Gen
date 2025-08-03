@@ -19,7 +19,7 @@ export const foodasian: EmojiData[] = [
   { code: '1F361', emoji: '🍡' },
   { code: '1F95F', emoji: '🥟' },
   { code: '1F960', emoji: '🥠' },
-  { code: '1F961', emoji: '🥡' }
+  { code: '1F961', emoji: '🥡' },
 ]
 
 export default foodasian

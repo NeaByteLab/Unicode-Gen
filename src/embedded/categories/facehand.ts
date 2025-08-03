@@ -9,7 +9,7 @@ export const facehand: EmojiData[] = [
   { code: '1FAE3', emoji: '🫣' },
   { code: '1F92B', emoji: '🤫' },
   { code: '1F914', emoji: '🤔' },
-  { code: '1FAE1', emoji: '🫡' }
+  { code: '1FAE1', emoji: '🫡' },
 ]
 
 export default facehand

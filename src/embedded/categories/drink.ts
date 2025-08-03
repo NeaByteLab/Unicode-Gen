@@ -22,7 +22,7 @@ export const drink: EmojiData[] = [
   { code: '1F9CB', emoji: '🧋' },
   { code: '1F9C3', emoji: '🧃' },
   { code: '1F9C9', emoji: '🧉' },
-  { code: '1F9CA', emoji: '🧊' }
+  { code: '1F9CA', emoji: '🧊' },
 ]
 
 export default drink

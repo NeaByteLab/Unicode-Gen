@@ -3,20 +3,10 @@
 
 import type { EmojiData } from '@/types/emoji'
 
-/**
- * Embedded emoji data structure
- *
- * Contains all emoji data embedded in TypeScript for universal compatibility.
- * Includes version information, statistics, and categorized emoji data.
- */
 export interface EmbeddedEmojiData {
-  /** Version string of the embedded data */
   version: string
-  /** Total number of emojis across all categories */
   totalEmojis: number
-  /** Total number of emoji categories */
   totalCategories: number
-  /** Categorized emoji data organized by subgroup */
   data: Record<string, EmojiData[]>
 }
 
@@ -39,7 +29,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FAE0', emoji: '🫠' },
       { code: '1F609', emoji: '😉' },
       { code: '1F60A', emoji: '😊' },
-      { code: '1F607', emoji: '😇' }
+      { code: '1F607', emoji: '😇' },
     ],
     'face-affection': [
       { code: '1F970', emoji: '🥰' },
@@ -50,7 +40,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '263A FE0F', emoji: '☺️' },
       { code: '1F61A', emoji: '😚' },
       { code: '1F619', emoji: '😙' },
-      { code: '1F972', emoji: '🥲' }
+      { code: '1F972', emoji: '🥲' },
     ],
     'face-tongue': [
       { code: '1F60B', emoji: '😋' },
@@ -58,7 +48,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F61C', emoji: '😜' },
       { code: '1F92A', emoji: '🤪' },
       { code: '1F61D', emoji: '😝' },
-      { code: '1F911', emoji: '🤑' }
+      { code: '1F911', emoji: '🤑' },
     ],
     'face-hand': [
       { code: '1F917', emoji: '🤗' },
@@ -67,7 +57,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FAE3', emoji: '🫣' },
       { code: '1F92B', emoji: '🤫' },
       { code: '1F914', emoji: '🤔' },
-      { code: '1FAE1', emoji: '🫡' }
+      { code: '1FAE1', emoji: '🫡' },
     ],
     'face-neutral-skeptical': [
       { code: '1F910', emoji: '🤐' },
@@ -85,7 +75,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F925', emoji: '🤥' },
       { code: '1FAE8', emoji: '🫨' },
       { code: '1F642 200D 2194 FE0F', emoji: '🙂‍↔️' },
-      { code: '1F642 200D 2195 FE0F', emoji: '🙂‍↕️' }
+      { code: '1F642 200D 2195 FE0F', emoji: '🙂‍↕️' },
     ],
     'face-sleepy': [
       { code: '1F60C', emoji: '😌' },
@@ -93,7 +83,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F62A', emoji: '😪' },
       { code: '1F924', emoji: '🤤' },
       { code: '1F634', emoji: '😴' },
-      { code: '1FAE9', emoji: '🫩' }
+      { code: '1FAE9', emoji: '🫩' },
     ],
     'face-unwell': [
       { code: '1F637', emoji: '😷' },
@@ -107,17 +97,17 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F974', emoji: '🥴' },
       { code: '1F635', emoji: '😵' },
       { code: '1F635 200D 1F4AB', emoji: '😵‍💫' },
-      { code: '1F92F', emoji: '🤯' }
+      { code: '1F92F', emoji: '🤯' },
     ],
     'face-hat': [
       { code: '1F920', emoji: '🤠' },
       { code: '1F973', emoji: '🥳' },
-      { code: '1F978', emoji: '🥸' }
+      { code: '1F978', emoji: '🥸' },
     ],
     'face-glasses': [
       { code: '1F60E', emoji: '😎' },
       { code: '1F913', emoji: '🤓' },
-      { code: '1F9D0', emoji: '🧐' }
+      { code: '1F9D0', emoji: '🧐' },
     ],
     'face-concerned': [
       { code: '1F615', emoji: '😕' },
@@ -145,7 +135,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F613', emoji: '😓' },
       { code: '1F629', emoji: '😩' },
       { code: '1F62B', emoji: '😫' },
-      { code: '1F971', emoji: '🥱' }
+      { code: '1F971', emoji: '🥱' },
     ],
     'face-negative': [
       { code: '1F624', emoji: '😤' },
@@ -155,7 +145,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F608', emoji: '😈' },
       { code: '1F47F', emoji: '👿' },
       { code: '1F480', emoji: '💀' },
-      { code: '2620 FE0F', emoji: '☠️' }
+      { code: '2620 FE0F', emoji: '☠️' },
     ],
     'face-costume': [
       { code: '1F4A9', emoji: '💩' },
@@ -165,7 +155,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F47B', emoji: '👻' },
       { code: '1F47D', emoji: '👽' },
       { code: '1F47E', emoji: '👾' },
-      { code: '1F916', emoji: '🤖' }
+      { code: '1F916', emoji: '🤖' },
     ],
     'cat-face': [
       { code: '1F63A', emoji: '😺' },
@@ -176,14 +166,14 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F63D', emoji: '😽' },
       { code: '1F640', emoji: '🙀' },
       { code: '1F63F', emoji: '😿' },
-      { code: '1F63E', emoji: '😾' }
+      { code: '1F63E', emoji: '😾' },
     ],
     'monkey-face': [
       { code: '1F648', emoji: '🙈' },
       { code: '1F649', emoji: '🙉' },
-      { code: '1F64A', emoji: '🙊' }
+      { code: '1F64A', emoji: '🙊' },
     ],
-    heart: [
+    'heart': [
       { code: '1F48C', emoji: '💌' },
       { code: '1F498', emoji: '💘' },
       { code: '1F49D', emoji: '💝' },
@@ -208,9 +198,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F90E', emoji: '🤎' },
       { code: '1F5A4', emoji: '🖤' },
       { code: '1FA76', emoji: '🩶' },
-      { code: '1F90D', emoji: '🤍' }
+      { code: '1F90D', emoji: '🤍' },
     ],
-    emotion: [
+    'emotion': [
       { code: '1F48B', emoji: '💋' },
       { code: '1F4AF', emoji: '💯' },
       { code: '1F4A2', emoji: '💢' },
@@ -224,7 +214,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F5E8 FE0F', emoji: '🗨️' },
       { code: '1F5EF FE0F', emoji: '🗯️' },
       { code: '1F4AD', emoji: '💭' },
-      { code: '1F4A4', emoji: '💤' }
+      { code: '1F4A4', emoji: '💤' },
     ],
     'hand-fingers-open': [
       { code: '1F44B', emoji: '👋' },
@@ -292,7 +282,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FAF8 1F3FC', emoji: '🫸🏼' },
       { code: '1FAF8 1F3FD', emoji: '🫸🏽' },
       { code: '1FAF8 1F3FE', emoji: '🫸🏾' },
-      { code: '1FAF8 1F3FF', emoji: '🫸🏿' }
+      { code: '1FAF8 1F3FF', emoji: '🫸🏿' },
     ],
     'hand-fingers-partial': [
       { code: '1F44C', emoji: '👌' },
@@ -348,7 +338,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F919 1F3FC', emoji: '🤙🏼' },
       { code: '1F919 1F3FD', emoji: '🤙🏽' },
       { code: '1F919 1F3FE', emoji: '🤙🏾' },
-      { code: '1F919 1F3FF', emoji: '🤙🏿' }
+      { code: '1F919 1F3FF', emoji: '🤙🏿' },
     ],
     'hand-single-finger': [
       { code: '1F448', emoji: '👈' },
@@ -392,7 +382,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FAF5 1F3FC', emoji: '🫵🏼' },
       { code: '1FAF5 1F3FD', emoji: '🫵🏽' },
       { code: '1FAF5 1F3FE', emoji: '🫵🏾' },
-      { code: '1FAF5 1F3FF', emoji: '🫵🏿' }
+      { code: '1FAF5 1F3FF', emoji: '🫵🏿' },
     ],
     'hand-fingers-closed': [
       { code: '1F44D', emoji: '👍' },
@@ -430,9 +420,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F91C 1F3FC', emoji: '🤜🏼' },
       { code: '1F91C 1F3FD', emoji: '🤜🏽' },
       { code: '1F91C 1F3FE', emoji: '🤜🏾' },
-      { code: '1F91C 1F3FF', emoji: '🤜🏿' }
+      { code: '1F91C 1F3FF', emoji: '🤜🏿' },
     ],
-    hands: [
+    'hands': [
       { code: '1F44F', emoji: '👏' },
       { code: '1F44F 1F3FB', emoji: '👏🏻' },
       { code: '1F44F 1F3FC', emoji: '👏🏼' },
@@ -494,7 +484,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F64F 1F3FC', emoji: '🙏🏼' },
       { code: '1F64F 1F3FD', emoji: '🙏🏽' },
       { code: '1F64F 1F3FE', emoji: '🙏🏾' },
-      { code: '1F64F 1F3FF', emoji: '🙏🏿' }
+      { code: '1F64F 1F3FF', emoji: '🙏🏿' },
     ],
     'hand-prop': [
       { code: '270D FE0F', emoji: '✍️' },
@@ -514,7 +504,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F933 1F3FC', emoji: '🤳🏼' },
       { code: '1F933 1F3FD', emoji: '🤳🏽' },
       { code: '1F933 1F3FE', emoji: '🤳🏾' },
-      { code: '1F933 1F3FF', emoji: '🤳🏿' }
+      { code: '1F933 1F3FF', emoji: '🤳🏿' },
     ],
     'body-parts': [
       { code: '1F4AA', emoji: '💪' },
@@ -564,9 +554,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F441 FE0F', emoji: '👁️' },
       { code: '1F445', emoji: '👅' },
       { code: '1F444', emoji: '👄' },
-      { code: '1FAE6', emoji: '🫦' }
+      { code: '1FAE6', emoji: '🫦' },
     ],
-    person: [
+    'person': [
       { code: '1F476', emoji: '👶' },
       { code: '1F476 1F3FB', emoji: '👶🏻' },
       { code: '1F476 1F3FC', emoji: '👶🏼' },
@@ -734,7 +724,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F475 1F3FC', emoji: '👵🏼' },
       { code: '1F475 1F3FD', emoji: '👵🏽' },
       { code: '1F475 1F3FE', emoji: '👵🏾' },
-      { code: '1F475 1F3FF', emoji: '👵🏿' }
+      { code: '1F475 1F3FF', emoji: '👵🏿' },
     ],
     'person-gesture': [
       { code: '1F64D', emoji: '🙍' },
@@ -916,7 +906,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F937 1F3FC 200D 2640 FE0F', emoji: '🤷🏼‍♀️' },
       { code: '1F937 1F3FD 200D 2640 FE0F', emoji: '🤷🏽‍♀️' },
       { code: '1F937 1F3FE 200D 2640 FE0F', emoji: '🤷🏾‍♀️' },
-      { code: '1F937 1F3FF 200D 2640 FE0F', emoji: '🤷🏿‍♀️' }
+      { code: '1F937 1F3FF 200D 2640 FE0F', emoji: '🤷🏿‍♀️' },
     ],
     'person-role': [
       { code: '1F9D1 200D 2695 FE0F', emoji: '🧑‍⚕️' },
@@ -1410,7 +1400,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F9D1 1F3FC 200D 1F37C', emoji: '🧑🏼‍🍼' },
       { code: '1F9D1 1F3FD 200D 1F37C', emoji: '🧑🏽‍🍼' },
       { code: '1F9D1 1F3FE 200D 1F37C', emoji: '🧑🏾‍🍼' },
-      { code: '1F9D1 1F3FF 200D 1F37C', emoji: '🧑🏿‍🍼' }
+      { code: '1F9D1 1F3FF 200D 1F37C', emoji: '🧑🏿‍🍼' },
     ],
     'person-fantasy': [
       { code: '1F47C', emoji: '👼' },
@@ -1569,7 +1559,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F9DF', emoji: '🧟' },
       { code: '1F9DF 200D 2642 FE0F', emoji: '🧟‍♂️' },
       { code: '1F9DF 200D 2640 FE0F', emoji: '🧟‍♀️' },
-      { code: '1F9CC', emoji: '🧌' }
+      { code: '1F9CC', emoji: '🧌' },
     ],
     'person-activity': [
       { code: '1F486', emoji: '💆' },
@@ -1898,7 +1888,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F9D7 1F3FC 200D 2640 FE0F', emoji: '🧗🏼‍♀️' },
       { code: '1F9D7 1F3FD 200D 2640 FE0F', emoji: '🧗🏽‍♀️' },
       { code: '1F9D7 1F3FE 200D 2640 FE0F', emoji: '🧗🏾‍♀️' },
-      { code: '1F9D7 1F3FF 200D 2640 FE0F', emoji: '🧗🏿‍♀️' }
+      { code: '1F9D7 1F3FF 200D 2640 FE0F', emoji: '🧗🏿‍♀️' },
     ],
     'person-sport': [
       { code: '1F93A', emoji: '🤺' },
@@ -2133,7 +2123,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F939 1F3FC 200D 2640 FE0F', emoji: '🤹🏼‍♀️' },
       { code: '1F939 1F3FD 200D 2640 FE0F', emoji: '🤹🏽‍♀️' },
       { code: '1F939 1F3FE 200D 2640 FE0F', emoji: '🤹🏾‍♀️' },
-      { code: '1F939 1F3FF 200D 2640 FE0F', emoji: '🤹🏿‍♀️' }
+      { code: '1F939 1F3FF 200D 2640 FE0F', emoji: '🤹🏿‍♀️' },
     ],
     'person-resting': [
       { code: '1F9D8', emoji: '🧘' },
@@ -2165,9 +2155,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F6CC 1F3FC', emoji: '🛌🏼' },
       { code: '1F6CC 1F3FD', emoji: '🛌🏽' },
       { code: '1F6CC 1F3FE', emoji: '🛌🏾' },
-      { code: '1F6CC 1F3FF', emoji: '🛌🏿' }
+      { code: '1F6CC 1F3FF', emoji: '🛌🏿' },
     ],
-    family: [
+    'family': [
       { code: '1F9D1 200D 1F91D 200D 1F9D1', emoji: '🧑‍🤝‍🧑' },
       { code: '1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FB', emoji: '🧑🏻‍🤝‍🧑🏻' },
       { code: '1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FC', emoji: '🧑🏻‍🤝‍🧑🏼' },
@@ -2504,7 +2494,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F469 200D 1F466 200D 1F466', emoji: '👩‍👦‍👦' },
       { code: '1F469 200D 1F467', emoji: '👩‍👧' },
       { code: '1F469 200D 1F467 200D 1F466', emoji: '👩‍👧‍👦' },
-      { code: '1F469 200D 1F467 200D 1F467', emoji: '👩‍👧‍👧' }
+      { code: '1F469 200D 1F467 200D 1F467', emoji: '👩‍👧‍👧' },
     ],
     'person-symbol': [
       { code: '1F5E3 FE0F', emoji: '🗣️' },
@@ -2517,7 +2507,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F9D1 200D 1F9D2', emoji: '🧑‍🧒' },
       { code: '1F9D1 200D 1F9D2 200D 1F9D2', emoji: '🧑‍🧒‍🧒' },
       { code: '1F463', emoji: '👣' },
-      { code: '1FAC6', emoji: '🫆' }
+      { code: '1FAC6', emoji: '🫆' },
     ],
     'animal-mammal': [
       { code: '1F435', emoji: '🐵' },
@@ -2585,7 +2575,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F9A8', emoji: '🦨' },
       { code: '1F998', emoji: '🦘' },
       { code: '1F9A1', emoji: '🦡' },
-      { code: '1F43E', emoji: '🐾' }
+      { code: '1F43E', emoji: '🐾' },
     ],
     'animal-bird': [
       { code: '1F983', emoji: '🦃' },
@@ -2609,9 +2599,11 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FABD', emoji: '🪽' },
       { code: '1F426 200D 2B1B', emoji: '🐦‍⬛' },
       { code: '1FABF', emoji: '🪿' },
-      { code: '1F426 200D 1F525', emoji: '🐦‍🔥' }
+      { code: '1F426 200D 1F525', emoji: '🐦‍🔥' },
     ],
-    'animal-amphibian': [{ code: '1F438', emoji: '🐸' }],
+    'animal-amphibian': [
+      { code: '1F438', emoji: '🐸' },
+    ],
     'animal-reptile': [
       { code: '1F40A', emoji: '🐊' },
       { code: '1F422', emoji: '🐢' },
@@ -2620,7 +2612,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F432', emoji: '🐲' },
       { code: '1F409', emoji: '🐉' },
       { code: '1F995', emoji: '🦕' },
-      { code: '1F996', emoji: '🦖' }
+      { code: '1F996', emoji: '🦖' },
     ],
     'animal-marine': [
       { code: '1F433', emoji: '🐳' },
@@ -2639,7 +2631,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F99E', emoji: '🦞' },
       { code: '1F990', emoji: '🦐' },
       { code: '1F991', emoji: '🦑' },
-      { code: '1F9AA', emoji: '🦪' }
+      { code: '1F9AA', emoji: '🦪' },
     ],
     'animal-bug': [
       { code: '1F40C', emoji: '🐌' },
@@ -2657,7 +2649,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F99F', emoji: '🦟' },
       { code: '1FAB0', emoji: '🪰' },
       { code: '1FAB1', emoji: '🪱' },
-      { code: '1F9A0', emoji: '🦠' }
+      { code: '1F9A0', emoji: '🦠' },
     ],
     'plant-flower': [
       { code: '1F490', emoji: '💐' },
@@ -2671,7 +2663,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F33B', emoji: '🌻' },
       { code: '1F33C', emoji: '🌼' },
       { code: '1F337', emoji: '🌷' },
-      { code: '1FABB', emoji: '🪻' }
+      { code: '1FABB', emoji: '🪻' },
     ],
     'plant-other': [
       { code: '1F331', emoji: '🌱' },
@@ -2690,7 +2682,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FAB9', emoji: '🪹' },
       { code: '1FABA', emoji: '🪺' },
       { code: '1F344', emoji: '🍄' },
-      { code: '1FABE', emoji: '🪾' }
+      { code: '1FABE', emoji: '🪾' },
     ],
     'food-fruit': [
       { code: '1F347', emoji: '🍇' },
@@ -2712,7 +2704,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F95D', emoji: '🥝' },
       { code: '1F345', emoji: '🍅' },
       { code: '1FAD2', emoji: '🫒' },
-      { code: '1F965', emoji: '🥥' }
+      { code: '1F965', emoji: '🥥' },
     ],
     'food-vegetable': [
       { code: '1F951', emoji: '🥑' },
@@ -2733,7 +2725,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FADA', emoji: '🫚' },
       { code: '1FADB', emoji: '🫛' },
       { code: '1F344 200D 1F7EB', emoji: '🍄‍🟫' },
-      { code: '1FADC', emoji: '🫜' }
+      { code: '1FADC', emoji: '🫜' },
     ],
     'food-prepared': [
       { code: '1F35E', emoji: '🍞' },
@@ -2769,7 +2761,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F37F', emoji: '🍿' },
       { code: '1F9C8', emoji: '🧈' },
       { code: '1F9C2', emoji: '🧂' },
-      { code: '1F96B', emoji: '🥫' }
+      { code: '1F96B', emoji: '🥫' },
     ],
     'food-asian': [
       { code: '1F371', emoji: '🍱' },
@@ -2788,7 +2780,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F361', emoji: '🍡' },
       { code: '1F95F', emoji: '🥟' },
       { code: '1F960', emoji: '🥠' },
-      { code: '1F961', emoji: '🥡' }
+      { code: '1F961', emoji: '🥡' },
     ],
     'food-sweet': [
       { code: '1F366', emoji: '🍦' },
@@ -2804,9 +2796,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F36C', emoji: '🍬' },
       { code: '1F36D', emoji: '🍭' },
       { code: '1F36E', emoji: '🍮' },
-      { code: '1F36F', emoji: '🍯' }
+      { code: '1F36F', emoji: '🍯' },
     ],
-    drink: [
+    'drink': [
       { code: '1F37C', emoji: '🍼' },
       { code: '1F95B', emoji: '🥛' },
       { code: '2615', emoji: '☕' },
@@ -2826,16 +2818,16 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F9CB', emoji: '🧋' },
       { code: '1F9C3', emoji: '🧃' },
       { code: '1F9C9', emoji: '🧉' },
-      { code: '1F9CA', emoji: '🧊' }
+      { code: '1F9CA', emoji: '🧊' },
     ],
-    dishware: [
+    'dishware': [
       { code: '1F962', emoji: '🥢' },
       { code: '1F37D FE0F', emoji: '🍽️' },
       { code: '1F374', emoji: '🍴' },
       { code: '1F944', emoji: '🥄' },
       { code: '1F52A', emoji: '🔪' },
       { code: '1FAD9', emoji: '🫙' },
-      { code: '1F3FA', emoji: '🏺' }
+      { code: '1F3FA', emoji: '🏺' },
     ],
     'place-map': [
       { code: '1F30D', emoji: '🌍' },
@@ -2844,7 +2836,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F310', emoji: '🌐' },
       { code: '1F5FA FE0F', emoji: '🗺️' },
       { code: '1F5FE', emoji: '🗾' },
-      { code: '1F9ED', emoji: '🧭' }
+      { code: '1F9ED', emoji: '🧭' },
     ],
     'place-geographic': [
       { code: '1F3D4 FE0F', emoji: '🏔️' },
@@ -2855,7 +2847,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F3D6 FE0F', emoji: '🏖️' },
       { code: '1F3DC FE0F', emoji: '🏜️' },
       { code: '1F3DD FE0F', emoji: '🏝️' },
-      { code: '1F3DE FE0F', emoji: '🏞️' }
+      { code: '1F3DE FE0F', emoji: '🏞️' },
     ],
     'place-building': [
       { code: '1F3DF FE0F', emoji: '🏟️' },
@@ -2884,7 +2876,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F3F0', emoji: '🏰' },
       { code: '1F492', emoji: '💒' },
       { code: '1F5FC', emoji: '🗼' },
-      { code: '1F5FD', emoji: '🗽' }
+      { code: '1F5FD', emoji: '🗽' },
     ],
     'place-religious': [
       { code: '26EA', emoji: '⛪' },
@@ -2892,7 +2884,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F6D5', emoji: '🛕' },
       { code: '1F54D', emoji: '🕍' },
       { code: '26E9 FE0F', emoji: '⛩️' },
-      { code: '1F54B', emoji: '🕋' }
+      { code: '1F54B', emoji: '🕋' },
     ],
     'place-other': [
       { code: '26F2', emoji: '⛲' },
@@ -2911,7 +2903,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F3A1', emoji: '🎡' },
       { code: '1F3A2', emoji: '🎢' },
       { code: '1F488', emoji: '💈' },
-      { code: '1F3AA', emoji: '🎪' }
+      { code: '1F3AA', emoji: '🎪' },
     ],
     'transport-ground': [
       { code: '1F682', emoji: '🚂' },
@@ -2963,7 +2955,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F6A5', emoji: '🚥' },
       { code: '1F6A6', emoji: '🚦' },
       { code: '1F6D1', emoji: '🛑' },
-      { code: '1F6A7', emoji: '🚧' }
+      { code: '1F6A7', emoji: '🚧' },
     ],
     'transport-water': [
       { code: '2693', emoji: '⚓' },
@@ -2974,7 +2966,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F6F3 FE0F', emoji: '🛳️' },
       { code: '26F4 FE0F', emoji: '⛴️' },
       { code: '1F6E5 FE0F', emoji: '🛥️' },
-      { code: '1F6A2', emoji: '🚢' }
+      { code: '1F6A2', emoji: '🚢' },
     ],
     'transport-air': [
       { code: '2708 FE0F', emoji: '✈️' },
@@ -2989,13 +2981,13 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F6A1', emoji: '🚡' },
       { code: '1F6F0 FE0F', emoji: '🛰️' },
       { code: '1F680', emoji: '🚀' },
-      { code: '1F6F8', emoji: '🛸' }
+      { code: '1F6F8', emoji: '🛸' },
     ],
-    hotel: [
+    'hotel': [
       { code: '1F6CE FE0F', emoji: '🛎️' },
-      { code: '1F9F3', emoji: '🧳' }
+      { code: '1F9F3', emoji: '🧳' },
     ],
-    time: [
+    'time': [
       { code: '231B', emoji: '⌛' },
       { code: '23F3', emoji: '⏳' },
       { code: '231A', emoji: '⌚' },
@@ -3026,7 +3018,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F559', emoji: '🕙' },
       { code: '1F565', emoji: '🕥' },
       { code: '1F55A', emoji: '🕚' },
-      { code: '1F566', emoji: '🕦' }
+      { code: '1F566', emoji: '🕦' },
     ],
     'sky & weather': [
       { code: '1F311', emoji: '🌑' },
@@ -3075,9 +3067,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '2604 FE0F', emoji: '☄️' },
       { code: '1F525', emoji: '🔥' },
       { code: '1F4A7', emoji: '💧' },
-      { code: '1F30A', emoji: '🌊' }
+      { code: '1F30A', emoji: '🌊' },
     ],
-    event: [
+    'event': [
       { code: '1F383', emoji: '🎃' },
       { code: '1F384', emoji: '🎄' },
       { code: '1F386', emoji: '🎆' },
@@ -3098,7 +3090,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F381', emoji: '🎁' },
       { code: '1F397 FE0F', emoji: '🎗️' },
       { code: '1F39F FE0F', emoji: '🎟️' },
-      { code: '1F3AB', emoji: '🎫' }
+      { code: '1F3AB', emoji: '🎫' },
     ],
     'award-medal': [
       { code: '1F396 FE0F', emoji: '🎖️' },
@@ -3106,9 +3098,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F3C5', emoji: '🏅' },
       { code: '1F947', emoji: '🥇' },
       { code: '1F948', emoji: '🥈' },
-      { code: '1F949', emoji: '🥉' }
+      { code: '1F949', emoji: '🥉' },
     ],
-    sport: [
+    'sport': [
       { code: '26BD', emoji: '⚽' },
       { code: '26BE', emoji: '⚾' },
       { code: '1F94E', emoji: '🥎' },
@@ -3135,9 +3127,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F3BD', emoji: '🎽' },
       { code: '1F3BF', emoji: '🎿' },
       { code: '1F6F7', emoji: '🛷' },
-      { code: '1F94C', emoji: '🥌' }
+      { code: '1F94C', emoji: '🥌' },
     ],
-    game: [
+    'game': [
       { code: '1F3AF', emoji: '🎯' },
       { code: '1FA80', emoji: '🪀' },
       { code: '1FA81', emoji: '🪁' },
@@ -3161,7 +3153,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '265F FE0F', emoji: '♟️' },
       { code: '1F0CF', emoji: '🃏' },
       { code: '1F004', emoji: '🀄' },
-      { code: '1F3B4', emoji: '🎴' }
+      { code: '1F3B4', emoji: '🎴' },
     ],
     'arts & crafts': [
       { code: '1F3AD', emoji: '🎭' },
@@ -3170,9 +3162,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F9F5', emoji: '🧵' },
       { code: '1FAA1', emoji: '🪡' },
       { code: '1F9F6', emoji: '🧶' },
-      { code: '1FAA2', emoji: '🪢' }
+      { code: '1FAA2', emoji: '🪢' },
     ],
-    clothing: [
+    'clothing': [
       { code: '1F453', emoji: '👓' },
       { code: '1F576 FE0F', emoji: '🕶️' },
       { code: '1F97D', emoji: '🥽' },
@@ -3219,9 +3211,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4FF', emoji: '📿' },
       { code: '1F484', emoji: '💄' },
       { code: '1F48D', emoji: '💍' },
-      { code: '1F48E', emoji: '💎' }
+      { code: '1F48E', emoji: '💎' },
     ],
-    sound: [
+    'sound': [
       { code: '1F507', emoji: '🔇' },
       { code: '1F508', emoji: '🔈' },
       { code: '1F509', emoji: '🔉' },
@@ -3230,9 +3222,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4E3', emoji: '📣' },
       { code: '1F4EF', emoji: '📯' },
       { code: '1F514', emoji: '🔔' },
-      { code: '1F515', emoji: '🔕' }
+      { code: '1F515', emoji: '🔕' },
     ],
-    music: [
+    'music': [
       { code: '1F3BC', emoji: '🎼' },
       { code: '1F3B5', emoji: '🎵' },
       { code: '1F3B6', emoji: '🎶' },
@@ -3241,7 +3233,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F39B FE0F', emoji: '🎛️' },
       { code: '1F3A4', emoji: '🎤' },
       { code: '1F3A7', emoji: '🎧' },
-      { code: '1F4FB', emoji: '📻' }
+      { code: '1F4FB', emoji: '📻' },
     ],
     'musical-instrument': [
       { code: '1F3B7', emoji: '🎷' },
@@ -3255,17 +3247,17 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FA98', emoji: '🪘' },
       { code: '1FA87', emoji: '🪇' },
       { code: '1FA88', emoji: '🪈' },
-      { code: '1FA89', emoji: '🪉' }
+      { code: '1FA89', emoji: '🪉' },
     ],
-    phone: [
+    'phone': [
       { code: '1F4F1', emoji: '📱' },
       { code: '1F4F2', emoji: '📲' },
       { code: '260E FE0F', emoji: '☎️' },
       { code: '1F4DE', emoji: '📞' },
       { code: '1F4DF', emoji: '📟' },
-      { code: '1F4E0', emoji: '📠' }
+      { code: '1F4E0', emoji: '📠' },
     ],
-    computer: [
+    'computer': [
       { code: '1F50B', emoji: '🔋' },
       { code: '1FAAB', emoji: '🪫' },
       { code: '1F50C', emoji: '🔌' },
@@ -3279,7 +3271,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4BE', emoji: '💾' },
       { code: '1F4BF', emoji: '💿' },
       { code: '1F4C0', emoji: '📀' },
-      { code: '1F9EE', emoji: '🧮' }
+      { code: '1F9EE', emoji: '🧮' },
     ],
     'light & video': [
       { code: '1F3A5', emoji: '🎥' },
@@ -3297,7 +3289,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4A1', emoji: '💡' },
       { code: '1F526', emoji: '🔦' },
       { code: '1F3EE', emoji: '🏮' },
-      { code: '1FA94', emoji: '🪔' }
+      { code: '1FA94', emoji: '🪔' },
     ],
     'book-paper': [
       { code: '1F4D4', emoji: '📔' },
@@ -3316,9 +3308,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F5DE FE0F', emoji: '🗞️' },
       { code: '1F4D1', emoji: '📑' },
       { code: '1F516', emoji: '🔖' },
-      { code: '1F3F7 FE0F', emoji: '🏷️' }
+      { code: '1F3F7 FE0F', emoji: '🏷️' },
     ],
-    money: [
+    'money': [
       { code: '1F4B0', emoji: '💰' },
       { code: '1FA99', emoji: '🪙' },
       { code: '1F4B4', emoji: '💴' },
@@ -3328,9 +3320,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4B8', emoji: '💸' },
       { code: '1F4B3', emoji: '💳' },
       { code: '1F9FE', emoji: '🧾' },
-      { code: '1F4B9', emoji: '💹' }
+      { code: '1F4B9', emoji: '💹' },
     ],
-    mail: [
+    'mail': [
       { code: '2709 FE0F', emoji: '✉️' },
       { code: '1F4E7', emoji: '📧' },
       { code: '1F4E8', emoji: '📨' },
@@ -3343,18 +3335,18 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4EC', emoji: '📬' },
       { code: '1F4ED', emoji: '📭' },
       { code: '1F4EE', emoji: '📮' },
-      { code: '1F5F3 FE0F', emoji: '🗳️' }
+      { code: '1F5F3 FE0F', emoji: '🗳️' },
     ],
-    writing: [
+    'writing': [
       { code: '270F FE0F', emoji: '✏️' },
       { code: '2712 FE0F', emoji: '✒️' },
       { code: '1F58B FE0F', emoji: '🖋️' },
       { code: '1F58A FE0F', emoji: '🖊️' },
       { code: '1F58C FE0F', emoji: '🖌️' },
       { code: '1F58D FE0F', emoji: '🖍️' },
-      { code: '1F4DD', emoji: '📝' }
+      { code: '1F4DD', emoji: '📝' },
     ],
-    office: [
+    'office': [
       { code: '1F4BC', emoji: '💼' },
       { code: '1F4C1', emoji: '📁' },
       { code: '1F4C2', emoji: '📂' },
@@ -3377,17 +3369,17 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '2702 FE0F', emoji: '✂️' },
       { code: '1F5C3 FE0F', emoji: '🗃️' },
       { code: '1F5C4 FE0F', emoji: '🗄️' },
-      { code: '1F5D1 FE0F', emoji: '🗑️' }
+      { code: '1F5D1 FE0F', emoji: '🗑️' },
     ],
-    lock: [
+    'lock': [
       { code: '1F512', emoji: '🔒' },
       { code: '1F513', emoji: '🔓' },
       { code: '1F50F', emoji: '🔏' },
       { code: '1F510', emoji: '🔐' },
       { code: '1F511', emoji: '🔑' },
-      { code: '1F5DD FE0F', emoji: '🗝️' }
+      { code: '1F5DD FE0F', emoji: '🗝️' },
     ],
-    tool: [
+    'tool': [
       { code: '1F528', emoji: '🔨' },
       { code: '1FA93', emoji: '🪓' },
       { code: '26CF FE0F', emoji: '⛏️' },
@@ -3414,27 +3406,27 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F9F0', emoji: '🧰' },
       { code: '1F9F2', emoji: '🧲' },
       { code: '1FA9C', emoji: '🪜' },
-      { code: '1FA8F', emoji: '🪏' }
+      { code: '1FA8F', emoji: '🪏' },
     ],
-    science: [
+    'science': [
       { code: '2697 FE0F', emoji: '⚗️' },
       { code: '1F9EA', emoji: '🧪' },
       { code: '1F9EB', emoji: '🧫' },
       { code: '1F9EC', emoji: '🧬' },
       { code: '1F52C', emoji: '🔬' },
       { code: '1F52D', emoji: '🔭' },
-      { code: '1F4E1', emoji: '📡' }
+      { code: '1F4E1', emoji: '📡' },
     ],
-    medical: [
+    'medical': [
       { code: '1F489', emoji: '💉' },
       { code: '1FA78', emoji: '🩸' },
       { code: '1F48A', emoji: '💊' },
       { code: '1FA79', emoji: '🩹' },
       { code: '1FA7C', emoji: '🩼' },
       { code: '1FA7A', emoji: '🩺' },
-      { code: '1FA7B', emoji: '🩻' }
+      { code: '1FA7B', emoji: '🩻' },
     ],
-    household: [
+    'household': [
       { code: '1F6AA', emoji: '🚪' },
       { code: '1F6D7', emoji: '🛗' },
       { code: '1FA9E', emoji: '🪞' },
@@ -3459,7 +3451,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FAA5', emoji: '🪥' },
       { code: '1F9FD', emoji: '🧽' },
       { code: '1F9EF', emoji: '🧯' },
-      { code: '1F6D2', emoji: '🛒' }
+      { code: '1F6D2', emoji: '🛒' },
     ],
     'other-object': [
       { code: '1F6AC', emoji: '🚬' },
@@ -3470,7 +3462,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1FAAC', emoji: '🪬' },
       { code: '1F5FF', emoji: '🗿' },
       { code: '1FAA7', emoji: '🪧' },
-      { code: '1FAAA', emoji: '🪪' }
+      { code: '1FAAA', emoji: '🪪' },
     ],
     'transport-sign': [
       { code: '1F3E7', emoji: '🏧' },
@@ -3485,9 +3477,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F6C2', emoji: '🛂' },
       { code: '1F6C3', emoji: '🛃' },
       { code: '1F6C4', emoji: '🛄' },
-      { code: '1F6C5', emoji: '🛅' }
+      { code: '1F6C5', emoji: '🛅' },
     ],
-    warning: [
+    'warning': [
       { code: '26A0 FE0F', emoji: '⚠️' },
       { code: '1F6B8', emoji: '🚸' },
       { code: '26D4', emoji: '⛔' },
@@ -3500,9 +3492,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4F5', emoji: '📵' },
       { code: '1F51E', emoji: '🔞' },
       { code: '2622 FE0F', emoji: '☢️' },
-      { code: '2623 FE0F', emoji: '☣️' }
+      { code: '2623 FE0F', emoji: '☣️' },
     ],
-    arrow: [
+    'arrow': [
       { code: '2B06 FE0F', emoji: '⬆️' },
       { code: '2197 FE0F', emoji: '↗️' },
       { code: '27A1 FE0F', emoji: '➡️' },
@@ -3523,9 +3515,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F51A', emoji: '🔚' },
       { code: '1F51B', emoji: '🔛' },
       { code: '1F51C', emoji: '🔜' },
-      { code: '1F51D', emoji: '🔝' }
+      { code: '1F51D', emoji: '🔝' },
     ],
-    religion: [
+    'religion': [
       { code: '1F6D0', emoji: '🛐' },
       { code: '269B FE0F', emoji: '⚛️' },
       { code: '1F549 FE0F', emoji: '🕉️' },
@@ -3538,9 +3530,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '262E FE0F', emoji: '☮️' },
       { code: '1F54E', emoji: '🕎' },
       { code: '1F52F', emoji: '🔯' },
-      { code: '1FAAF', emoji: '🪯' }
+      { code: '1FAAF', emoji: '🪯' },
     ],
-    zodiac: [
+    'zodiac': [
       { code: '2648', emoji: '♈' },
       { code: '2649', emoji: '♉' },
       { code: '264A', emoji: '♊' },
@@ -3553,7 +3545,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '2651', emoji: '♑' },
       { code: '2652', emoji: '♒' },
       { code: '2653', emoji: '♓' },
-      { code: '26CE', emoji: '⛎' }
+      { code: '26CE', emoji: '⛎' },
     ],
     'av-symbol': [
       { code: '1F500', emoji: '🔀' },
@@ -3580,33 +3572,33 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4F6', emoji: '📶' },
       { code: '1F6DC', emoji: '🛜' },
       { code: '1F4F3', emoji: '📳' },
-      { code: '1F4F4', emoji: '📴' }
+      { code: '1F4F4', emoji: '📴' },
     ],
-    gender: [
+    'gender': [
       { code: '2640 FE0F', emoji: '♀️' },
       { code: '2642 FE0F', emoji: '♂️' },
-      { code: '26A7 FE0F', emoji: '⚧️' }
+      { code: '26A7 FE0F', emoji: '⚧️' },
     ],
-    math: [
+    'math': [
       { code: '2716 FE0F', emoji: '✖️' },
       { code: '2795', emoji: '➕' },
       { code: '2796', emoji: '➖' },
       { code: '2797', emoji: '➗' },
       { code: '1F7F0', emoji: '🟰' },
-      { code: '267E FE0F', emoji: '♾️' }
+      { code: '267E FE0F', emoji: '♾️' },
     ],
-    punctuation: [
+    'punctuation': [
       { code: '203C FE0F', emoji: '‼️' },
       { code: '2049 FE0F', emoji: '⁉️' },
       { code: '2753', emoji: '❓' },
       { code: '2754', emoji: '❔' },
       { code: '2755', emoji: '❕' },
       { code: '2757', emoji: '❗' },
-      { code: '3030 FE0F', emoji: '〰️' }
+      { code: '3030 FE0F', emoji: '〰️' },
     ],
-    currency: [
+    'currency': [
       { code: '1F4B1', emoji: '💱' },
-      { code: '1F4B2', emoji: '💲' }
+      { code: '1F4B2', emoji: '💲' },
     ],
     'other-symbol': [
       { code: '2695 FE0F', emoji: '⚕️' },
@@ -3630,9 +3622,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '00A9 FE0F', emoji: '©️' },
       { code: '00AE FE0F', emoji: '®️' },
       { code: '2122 FE0F', emoji: '™️' },
-      { code: '1FADF', emoji: '🫟' }
+      { code: '1FADF', emoji: '🫟' },
     ],
-    keycap: [
+    'keycap': [
       { code: '0023 FE0F 20E3', emoji: '#️⃣' },
       { code: '002A FE0F 20E3', emoji: '*️⃣' },
       { code: '0030 FE0F 20E3', emoji: '0️⃣' },
@@ -3645,9 +3637,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '0037 FE0F 20E3', emoji: '7️⃣' },
       { code: '0038 FE0F 20E3', emoji: '8️⃣' },
       { code: '0039 FE0F 20E3', emoji: '9️⃣' },
-      { code: '1F51F', emoji: '🔟' }
+      { code: '1F51F', emoji: '🔟' },
     ],
-    alphanum: [
+    'alphanum': [
       { code: '1F520', emoji: '🔠' },
       { code: '1F521', emoji: '🔡' },
       { code: '1F522', emoji: '🔢' },
@@ -3686,9 +3678,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '3297 FE0F', emoji: '㊗️' },
       { code: '3299 FE0F', emoji: '㊙️' },
       { code: '1F23A', emoji: '🈺' },
-      { code: '1F235', emoji: '🈵' }
+      { code: '1F235', emoji: '🈵' },
     ],
-    geometric: [
+    'geometric': [
       { code: '1F534', emoji: '🔴' },
       { code: '1F7E0', emoji: '🟠' },
       { code: '1F7E1', emoji: '🟡' },
@@ -3722,9 +3714,9 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F4A0', emoji: '💠' },
       { code: '1F518', emoji: '🔘' },
       { code: '1F533', emoji: '🔳' },
-      { code: '1F532', emoji: '🔲' }
+      { code: '1F532', emoji: '🔲' },
     ],
-    flag: [
+    'flag': [
       { code: '1F3C1', emoji: '🏁' },
       { code: '1F6A9', emoji: '🚩' },
       { code: '1F38C', emoji: '🎌' },
@@ -3732,7 +3724,7 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F3F3 FE0F', emoji: '🏳️' },
       { code: '1F3F3 FE0F 200D 1F308', emoji: '🏳️‍🌈' },
       { code: '1F3F3 FE0F 200D 26A7 FE0F', emoji: '🏳️‍⚧️' },
-      { code: '1F3F4 200D 2620 FE0F', emoji: '🏴‍☠️' }
+      { code: '1F3F4 200D 2620 FE0F', emoji: '🏴‍☠️' },
     ],
     'country-flag': [
       { code: '1F1E6 1F1E8', emoji: '🇦🇨' },
@@ -3993,13 +3985,13 @@ const embeddedData: EmbeddedEmojiData = {
       { code: '1F1FE 1F1F9', emoji: '🇾🇹' },
       { code: '1F1FF 1F1E6', emoji: '🇿🇦' },
       { code: '1F1FF 1F1F2', emoji: '🇿🇲' },
-      { code: '1F1FF 1F1FC', emoji: '🇿🇼' }
+      { code: '1F1FF 1F1FC', emoji: '🇿🇼' },
     ],
     'subdivision-flag': [
       { code: '1F3F4 E0067 E0062 E0065 E006E E0067 E007F', emoji: '🏴󠁧󠁢󠁥󠁮󠁧󠁿' },
       { code: '1F3F4 E0067 E0062 E0073 E0063 E0074 E007F', emoji: '🏴󠁧󠁢󠁳󠁣󠁴󠁿' },
-      { code: '1F3F4 E0067 E0062 E0077 E006C E0073 E007F', emoji: '🏴󠁧󠁢󠁷󠁬󠁳󠁿' }
-    ]
+      { code: '1F3F4 E0067 E0062 E0077 E006C E0073 E007F', emoji: '🏴󠁧󠁢󠁷󠁬󠁳󠁿' },
+    ],
   }
 }
 

@@ -11,7 +11,7 @@ export const otherobject: EmojiData[] = [
   { code: '1FAAC', emoji: '🪬' },
   { code: '1F5FF', emoji: '🗿' },
   { code: '1FAA7', emoji: '🪧' },
-  { code: '1FAAA', emoji: '🪪' }
+  { code: '1FAAA', emoji: '🪪' },
 ]
 
 export default otherobject

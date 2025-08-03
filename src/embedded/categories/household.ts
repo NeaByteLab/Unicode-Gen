@@ -27,7 +27,7 @@ export const household: EmojiData[] = [
   { code: '1FAA5', emoji: '🪥' },
   { code: '1F9FD', emoji: '🧽' },
   { code: '1F9EF', emoji: '🧯' },
-  { code: '1F6D2', emoji: '🛒' }
+  { code: '1F6D2', emoji: '🛒' },
 ]
 
 export default household

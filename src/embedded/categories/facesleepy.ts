@@ -8,7 +8,7 @@ export const facesleepy: EmojiData[] = [
   { code: '1F62A', emoji: '😪' },
   { code: '1F924', emoji: '🤤' },
   { code: '1F634', emoji: '😴' },
-  { code: '1FAE9', emoji: '🫩' }
+  { code: '1FAE9', emoji: '🫩' },
 ]
 
 export default facesleepy

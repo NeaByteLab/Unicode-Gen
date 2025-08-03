@@ -11,7 +11,7 @@ export const music: EmojiData[] = [
   { code: '1F39B FE0F', emoji: '🎛️' },
   { code: '1F3A4', emoji: '🎤' },
   { code: '1F3A7', emoji: '🎧' },
-  { code: '1F4FB', emoji: '📻' }
+  { code: '1F4FB', emoji: '📻' },
 ]
 
 export default music

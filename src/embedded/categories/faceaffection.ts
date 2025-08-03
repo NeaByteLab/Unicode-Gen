@@ -11,7 +11,7 @@ export const faceaffection: EmojiData[] = [
   { code: '263A FE0F', emoji: '☺️' },
   { code: '1F61A', emoji: '😚' },
   { code: '1F619', emoji: '😙' },
-  { code: '1F972', emoji: '🥲' }
+  { code: '1F972', emoji: '🥲' },
 ]
 
 export default faceaffection

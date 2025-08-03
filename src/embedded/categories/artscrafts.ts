@@ -9,7 +9,7 @@ export const artscrafts: EmojiData[] = [
   { code: '1F9F5', emoji: '🧵' },
   { code: '1FAA1', emoji: '🪡' },
   { code: '1F9F6', emoji: '🧶' },
-  { code: '1FAA2', emoji: '🪢' }
+  { code: '1FAA2', emoji: '🪢' },
 ]
 
 export default artscrafts

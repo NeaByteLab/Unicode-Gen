@@ -36,7 +36,7 @@ export const foodprepared: EmojiData[] = [
   { code: '1F37F', emoji: '🍿' },
   { code: '1F9C8', emoji: '🧈' },
   { code: '1F9C2', emoji: '🧂' },
-  { code: '1F96B', emoji: '🥫' }
+  { code: '1F96B', emoji: '🥫' },
 ]
 
 export default foodprepared

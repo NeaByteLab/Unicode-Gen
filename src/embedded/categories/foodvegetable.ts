@@ -21,7 +21,7 @@ export const foodvegetable: EmojiData[] = [
   { code: '1FADA', emoji: '🫚' },
   { code: '1FADB', emoji: '🫛' },
   { code: '1F344 200D 1F7EB', emoji: '🍄‍🟫' },
-  { code: '1FADC', emoji: '🫜' }
+  { code: '1FADC', emoji: '🫜' },
 ]
 
 export default foodvegetable

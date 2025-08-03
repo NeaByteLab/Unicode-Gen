@@ -19,7 +19,7 @@ export const animalmarine: EmojiData[] = [
   { code: '1F99E', emoji: '🦞' },
   { code: '1F990', emoji: '🦐' },
   { code: '1F991', emoji: '🦑' },
-  { code: '1F9AA', emoji: '🦪' }
+  { code: '1F9AA', emoji: '🦪' },
 ]
 
 export default animalmarine

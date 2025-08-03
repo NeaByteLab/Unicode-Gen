@@ -56,7 +56,7 @@ export const handfingerspartial: EmojiData[] = [
   { code: '1F919 1F3FC', emoji: '🤙🏼' },
   { code: '1F919 1F3FD', emoji: '🤙🏽' },
   { code: '1F919 1F3FE', emoji: '🤙🏾' },
-  { code: '1F919 1F3FF', emoji: '🤙🏿' }
+  { code: '1F919 1F3FF', emoji: '🤙🏿' },
 ]
 
 export default handfingerspartial

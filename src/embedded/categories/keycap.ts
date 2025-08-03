@@ -15,7 +15,7 @@ export const keycap: EmojiData[] = [
   { code: '0037 FE0F 20E3', emoji: '7️⃣' },
   { code: '0038 FE0F 20E3', emoji: '8️⃣' },
   { code: '0039 FE0F 20E3', emoji: '9️⃣' },
-  { code: '1F51F', emoji: '🔟' }
+  { code: '1F51F', emoji: '🔟' },
 ]
 
 export default keycap

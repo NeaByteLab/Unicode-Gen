@@ -339,7 +339,7 @@ export const family: EmojiData[] = [
   { code: '1F469 200D 1F466 200D 1F466', emoji: '👩‍👦‍👦' },
   { code: '1F469 200D 1F467', emoji: '👩‍👧' },
   { code: '1F469 200D 1F467 200D 1F466', emoji: '👩‍👧‍👦' },
-  { code: '1F469 200D 1F467 200D 1F467', emoji: '👩‍👧‍👧' }
+  { code: '1F469 200D 1F467 200D 1F467', emoji: '👩‍👧‍👧' },
 ]
 
 export default family

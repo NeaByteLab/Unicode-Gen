@@ -19,7 +19,7 @@ export const bookpaper: EmojiData[] = [
   { code: '1F5DE FE0F', emoji: '🗞️' },
   { code: '1F4D1', emoji: '📑' },
   { code: '1F516', emoji: '🔖' },
-  { code: '1F3F7 FE0F', emoji: '🏷️' }
+  { code: '1F3F7 FE0F', emoji: '🏷️' },
 ]
 
 export default bookpaper

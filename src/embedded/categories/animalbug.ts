@@ -18,7 +18,7 @@ export const animalbug: EmojiData[] = [
   { code: '1F99F', emoji: '🦟' },
   { code: '1FAB0', emoji: '🪰' },
   { code: '1FAB1', emoji: '🪱' },
-  { code: '1F9A0', emoji: '🦠' }
+  { code: '1F9A0', emoji: '🦠' },
 ]
 
 export default animalbug

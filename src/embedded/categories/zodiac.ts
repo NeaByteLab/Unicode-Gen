@@ -15,7 +15,7 @@ export const zodiac: EmojiData[] = [
   { code: '2651', emoji: '♑' },
   { code: '2652', emoji: '♒' },
   { code: '2653', emoji: '♓' },
-  { code: '26CE', emoji: '⛎' }
+  { code: '26CE', emoji: '⛎' },
 ]
 
 export default zodiac

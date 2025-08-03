@@ -13,7 +13,7 @@ export const personsymbol: EmojiData[] = [
   { code: '1F9D1 200D 1F9D2', emoji: '🧑‍🧒' },
   { code: '1F9D1 200D 1F9D2 200D 1F9D2', emoji: '🧑‍🧒‍🧒' },
   { code: '1F463', emoji: '👣' },
-  { code: '1FAC6', emoji: '🫆' }
+  { code: '1FAC6', emoji: '🫆' },
 ]
 
 export default personsymbol

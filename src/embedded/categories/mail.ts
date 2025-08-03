@@ -15,7 +15,7 @@ export const mail: EmojiData[] = [
   { code: '1F4EC', emoji: '📬' },
   { code: '1F4ED', emoji: '📭' },
   { code: '1F4EE', emoji: '📮' },
-  { code: '1F5F3 FE0F', emoji: '🗳️' }
+  { code: '1F5F3 FE0F', emoji: '🗳️' },
 ]
 
 export default mail

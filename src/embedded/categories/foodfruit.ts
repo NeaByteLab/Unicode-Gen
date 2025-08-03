@@ -22,7 +22,7 @@ export const foodfruit: EmojiData[] = [
   { code: '1F95D', emoji: '🥝' },
   { code: '1F345', emoji: '🍅' },
   { code: '1FAD2', emoji: '🫒' },
-  { code: '1F965', emoji: '🥥' }
+  { code: '1F965', emoji: '🥥' },
 ]
 
 export default foodfruit

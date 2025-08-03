@@ -68,7 +68,7 @@ export const animalmammal: EmojiData[] = [
   { code: '1F9A8', emoji: '🦨' },
   { code: '1F998', emoji: '🦘' },
   { code: '1F9A1', emoji: '🦡' },
-  { code: '1F43E', emoji: '🐾' }
+  { code: '1F43E', emoji: '🐾' },
 ]
 
 export default animalmammal

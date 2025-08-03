@@ -11,7 +11,7 @@ export const sound: EmojiData[] = [
   { code: '1F4E3', emoji: '📣' },
   { code: '1F4EF', emoji: '📯' },
   { code: '1F514', emoji: '🔔' },
-  { code: '1F515', emoji: '🔕' }
+  { code: '1F515', emoji: '🔕' },
 ]
 
 export default sound

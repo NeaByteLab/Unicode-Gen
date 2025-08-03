@@ -16,7 +16,7 @@ export const foodsweet: EmojiData[] = [
   { code: '1F36C', emoji: '🍬' },
   { code: '1F36D', emoji: '🍭' },
   { code: '1F36E', emoji: '🍮' },
-  { code: '1F36F', emoji: '🍯' }
+  { code: '1F36F', emoji: '🍯' },
 ]
 
 export default foodsweet

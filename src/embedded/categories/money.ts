@@ -12,7 +12,7 @@ export const money: EmojiData[] = [
   { code: '1F4B8', emoji: '💸' },
   { code: '1F4B3', emoji: '💳' },
   { code: '1F9FE', emoji: '🧾' },
-  { code: '1F4B9', emoji: '💹' }
+  { code: '1F4B9', emoji: '💹' },
 ]
 
 export default money

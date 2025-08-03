@@ -27,7 +27,7 @@ export const avsymbol: EmojiData[] = [
   { code: '1F4F6', emoji: '📶' },
   { code: '1F6DC', emoji: '🛜' },
   { code: '1F4F3', emoji: '📳' },
-  { code: '1F4F4', emoji: '📴' }
+  { code: '1F4F4', emoji: '📴' },
 ]
 
 export default avsymbol

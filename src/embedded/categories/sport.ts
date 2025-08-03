@@ -29,7 +29,7 @@ export const sport: EmojiData[] = [
   { code: '1F3BD', emoji: '🎽' },
   { code: '1F3BF', emoji: '🎿' },
   { code: '1F6F7', emoji: '🛷' },
-  { code: '1F94C', emoji: '🥌' }
+  { code: '1F94C', emoji: '🥌' },
 ]
 
 export default sport

@@ -15,7 +15,7 @@ export const warning: EmojiData[] = [
   { code: '1F4F5', emoji: '📵' },
   { code: '1F51E', emoji: '🔞' },
   { code: '2622 FE0F', emoji: '☢️' },
-  { code: '2623 FE0F', emoji: '☣️' }
+  { code: '2623 FE0F', emoji: '☣️' },
 ]
 
 export default warning

@@ -25,7 +25,7 @@ export const office: EmojiData[] = [
   { code: '2702 FE0F', emoji: '✂️' },
   { code: '1F5C3 FE0F', emoji: '🗃️' },
   { code: '1F5C4 FE0F', emoji: '🗄️' },
-  { code: '1F5D1 FE0F', emoji: '🗑️' }
+  { code: '1F5D1 FE0F', emoji: '🗑️' },
 ]
 
 export default office

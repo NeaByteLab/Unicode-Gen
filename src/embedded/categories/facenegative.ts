@@ -10,7 +10,7 @@ export const facenegative: EmojiData[] = [
   { code: '1F608', emoji: '😈' },
   { code: '1F47F', emoji: '👿' },
   { code: '1F480', emoji: '💀' },
-  { code: '2620 FE0F', emoji: '☠️' }
+  { code: '2620 FE0F', emoji: '☠️' },
 ]
 
 export default facenegative

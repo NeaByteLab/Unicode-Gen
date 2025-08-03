@@ -16,7 +16,7 @@ export const facesmiling: EmojiData[] = [
   { code: '1FAE0', emoji: '🫠' },
   { code: '1F609', emoji: '😉' },
   { code: '1F60A', emoji: '😊' },
-  { code: '1F607', emoji: '😇' }
+  { code: '1F607', emoji: '😇' },
 ]
 
 export default facesmiling

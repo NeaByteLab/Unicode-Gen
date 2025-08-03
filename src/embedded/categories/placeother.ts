@@ -19,7 +19,7 @@ export const placeother: EmojiData[] = [
   { code: '1F3A1', emoji: '🎡' },
   { code: '1F3A2', emoji: '🎢' },
   { code: '1F488', emoji: '💈' },
-  { code: '1F3AA', emoji: '🎪' }
+  { code: '1F3AA', emoji: '🎪' },
 ]
 
 export default placeother
