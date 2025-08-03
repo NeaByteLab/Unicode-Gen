@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unicode-Gen Browser Example</title>
+    <style>
+      body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #f5f5f5;
+      }
+      .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+      color: #333;
+      text-align: center;
+      margin-bottom: 30px;
+      }
+      .demo-section {
+      margin: 20px 0;
+      padding: 20px;
+      border: 1px solid #e0e0e0;
+      border-radius: 5px;
+      background: #fafafa;
+      }
+      .emoji-display {
+      font-size: 48px;
+      text-align: center;
+      margin: 20px 0;
+      padding: 20px;
+      background: white;
+      border-radius: 5px;
+      border: 2px solid #e0e0e0;
+      }
+      button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 5px;
+      font-size: 14px;
+      }
+      button:hover {
+      background: #0056b3;
+      }
+      .code {
+      background: #f8f9fa;
+      padding: 10px;
+      border-radius: 3px;
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      margin: 10px 0;
+      }
+      .result {
+      background: #e9ecef;
+      padding: 10px;
+      border-radius: 3px;
+      margin: 10px 0;
+      font-family: 'Courier New', monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎲 Unicode-Gen Browser Demo</h1>
+      <div class="demo-section">
+        <h3>🚀 Basic Usage</h3>
+        <div class="emoji-display" id="basic-emoji">🎲</div>
+        <button onclick="generateBasic()">Generate Random Emoji</button>
+        <div class="code">generator.random()</div>
+      </div>
+      <div class="demo-section">
+        <h3>💖 Category Specific</h3>
+        <div class="emoji-display" id="category-emoji">💖</div>
+        <button onclick="generateHeart()">Generate Heart</button>
+        <button onclick="generateAnimal()">Generate Animal</button>
+        <button onclick="generateFood()">Generate Food</button>
+        <div class="code">generator.random({ category: 'heart' })</div>
+      </div>
+      <div class="demo-section">
+        <h3>🔢 Multiple Emojis</h3>
+        <div class="emoji-display" id="multiple-emojis">🎲🎲🎲</div>
+        <button onclick="generateMultiple()">Generate 5 Random</button>
+        <div class="code">generator.random({ count: 5 })</div>
+      </div>
+      <div class="demo-section">
+        <h3>📝 Unicode Codes</h3>
+        <div class="result" id="code-result">Click button to generate code</div>
+        <button onclick="generateCode()">Generate Code</button>
+        <div class="code">generator.random({ type: 'code' })</div>
+      </div>
+      <div class="demo-section">
+        <h3>📊 Full Object</h3>
+        <div class="result" id="object-result">Click button to generate object</div>
+        <button onclick="generateObject()">Generate Object</button>
+        <div class="code">generator.random({ type: 'both' })</div>
+      </div>
+      <div class="demo-section">
+        <h3>📂 Available Categories</h3>
+        <div class="result" id="categories-result">Click button to see categories</div>
+        <button onclick="showCategories()">Show Categories</button>
+        <div class="code">generator.getCategories()</div>
+      </div>
+    </div>
+    <!-- Load the library -->
+    <script src="../dist/unicode-gen.min.js"></script>
+    <script>
+      // Access the global UnicodeGen object
+      const generator = UnicodeGen.default
+      
+      function generateBasic() {
+        const emoji = generator.random()
+        document.getElementById('basic-emoji').textContent = emoji
+      }
+      
+      function generateHeart() {
+        const emoji = generator.random({ category: 'heart' })
+        document.getElementById('category-emoji').textContent = emoji
+      }
+      
+      function generateAnimal() {
+        const emoji = generator.random({ category: 'animal-mammal' })
+        document.getElementById('category-emoji').textContent = emoji
+      }
+      
+      function generateFood() {
+        const emoji = generator.random({ category: 'food-fruit' })
+        document.getElementById('category-emoji').textContent = emoji
+      }
+      
+      function generateMultiple() {
+        const emojis = generator.random({ count: 5 })
+        document.getElementById('multiple-emojis').textContent = emojis.join('')
+      }
+      
+      function generateCode() {
+        const code = generator.random({ type: 'code' })
+        document.getElementById('code-result').textContent = code
+      }
+      
+      function generateObject() {
+        const obj = generator.random({ type: 'both' })
+        document.getElementById('object-result').textContent = JSON.stringify(obj, null, 2)
+      }
+      
+      function showCategories() {
+        const categories = generator.getCategories()
+        document.getElementById('categories-result').textContent = categories.slice(0, 10).join(', ') + '...'
+      }
+      
+      // Initialize with a random emoji
+      generateBasic()
+    </script>
+  </body>
+</html>

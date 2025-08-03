@@ -1,0 +1,50 @@
+// Auto-generated category: hand-single-finger
+
+import type { EmojiData } from '@/types/emoji'
+
+export const handsinglefinger: EmojiData[] = [
+  { code: '1F448', emoji: '👈' },
+  { code: '1F448 1F3FB', emoji: '👈🏻' },
+  { code: '1F448 1F3FC', emoji: '👈🏼' },
+  { code: '1F448 1F3FD', emoji: '👈🏽' },
+  { code: '1F448 1F3FE', emoji: '👈🏾' },
+  { code: '1F448 1F3FF', emoji: '👈🏿' },
+  { code: '1F449', emoji: '👉' },
+  { code: '1F449 1F3FB', emoji: '👉🏻' },
+  { code: '1F449 1F3FC', emoji: '👉🏼' },
+  { code: '1F449 1F3FD', emoji: '👉🏽' },
+  { code: '1F449 1F3FE', emoji: '👉🏾' },
+  { code: '1F449 1F3FF', emoji: '👉🏿' },
+  { code: '1F446', emoji: '👆' },
+  { code: '1F446 1F3FB', emoji: '👆🏻' },
+  { code: '1F446 1F3FC', emoji: '👆🏼' },
+  { code: '1F446 1F3FD', emoji: '👆🏽' },
+  { code: '1F446 1F3FE', emoji: '👆🏾' },
+  { code: '1F446 1F3FF', emoji: '👆🏿' },
+  { code: '1F595', emoji: '🖕' },
+  { code: '1F595 1F3FB', emoji: '🖕🏻' },
+  { code: '1F595 1F3FC', emoji: '🖕🏼' },
+  { code: '1F595 1F3FD', emoji: '🖕🏽' },
+  { code: '1F595 1F3FE', emoji: '🖕🏾' },
+  { code: '1F595 1F3FF', emoji: '🖕🏿' },
+  { code: '1F447', emoji: '👇' },
+  { code: '1F447 1F3FB', emoji: '👇🏻' },
+  { code: '1F447 1F3FC', emoji: '👇🏼' },
+  { code: '1F447 1F3FD', emoji: '👇🏽' },
+  { code: '1F447 1F3FE', emoji: '👇🏾' },
+  { code: '1F447 1F3FF', emoji: '👇🏿' },
+  { code: '261D FE0F', emoji: '☝️' },
+  { code: '261D 1F3FB', emoji: '☝🏻' },
+  { code: '261D 1F3FC', emoji: '☝🏼' },
+  { code: '261D 1F3FD', emoji: '☝🏽' },
+  { code: '261D 1F3FE', emoji: '☝🏾' },
+  { code: '261D 1F3FF', emoji: '☝🏿' },
+  { code: '1FAF5', emoji: '🫵' },
+  { code: '1FAF5 1F3FB', emoji: '🫵🏻' },
+  { code: '1FAF5 1F3FC', emoji: '🫵🏼' },
+  { code: '1FAF5 1F3FD', emoji: '🫵🏽' },
+  { code: '1FAF5 1F3FE', emoji: '🫵🏾' },
+  { code: '1FAF5 1F3FF', emoji: '🫵🏿' }
+]
+
+export default handsinglefinger

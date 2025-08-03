@@ -1,0 +1,92 @@
+{
+  "name": "unicode-gen",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript library for generating random Unicode emojis with embedded data for instant offline usage",
+  "main": "dist/index.js",
+  "module": "dist/unicode-gen.esm.js",
+  "browser": "dist/unicode-gen.min.js",
+  "unpkg": "dist/unicode-gen.min.js",
+  "jsdelivr": "dist/unicode-gen.min.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./browser": {
+      "import": "./dist/unicode-gen.esm.js",
+      "types": "./dist/index.browser.d.ts"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NeaByteLab/Unicode-Gen.git"
+  },
+  "homepage": "https://github.com/NeaByteLab/Unicode-Gen#readme",
+  "bugs": {
+    "url": "https://github.com/NeaByteLab/Unicode-Gen/issues"
+  },
+  "author": "NeaByteLab",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "unicode",
+    "emoji",
+    "generator",
+    "random",
+    "typescript",
+    "node",
+    "browser",
+    "universal",
+    "embedded",
+    "offline"
+  ],
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "build:browser": "rollup -c",
+    "build:with-data": "npm run generate-data && npm run build && npm run build:browser",
+    "prepublishOnly": "npm run build:with-data",
+    "generate-data": "tsx src/generate-data.ts",
+    "example": "tsx examples/basic-usage.ts",
+    "lint": "eslint src/**/*.ts --ignore-pattern 'src/embedded/**/*'",
+    "lint:fix": "eslint src/**/*.ts --fix --ignore-pattern 'src/embedded/**/*'",
+    "format": "prettier --write src/",
+    "format:check": "prettier --check src/"
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.0",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/node": "^24.1.0",
+    "@typescript-eslint/eslint-plugin": "^8.38.0",
+    "@typescript-eslint/parser": "^8.38.0",
+    "eslint": "^9.32.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-sonarjs": "^3.0.4",
+    "prettier": "^3.6.2",
+    "rollup": "^4.9.0",
+    "tsc-alias": "^1.8.16",
+    "tsconfig-paths": "^4.2.0",
+    "tslib": "^2.8.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
